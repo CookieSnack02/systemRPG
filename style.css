@@ -1,0 +1,33 @@
+body{
+    padding: 0;
+    margin: 0;
+    font-family: 'Cinzel', serif;
+}
+
+.lista_navegacao {
+  list-style-type: none;
+  margin: 0;
+  padding: 10px;
+  background-color: #1c1e1f;
+  display: flex;
+  justify-content: center;
+
+}
+
+.lista_navegacao li a {
+  display: block;
+  color: white;
+  padding: 20px 20px;
+  text-decoration: none;
+}
+
+.lista_navegacao li a:hover {
+  background-color: #f76c7c;
+  border-radius: 6px;
+  transition: 0.3s ease;
+}
+
+p {
+  margin: 10px;
+}
+
